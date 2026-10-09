@@ -15,7 +15,7 @@ function App() {
       </GridItem>
 
       <GridItem area="aside" hideBelow="lg">
-        Aside
+        Asidel
       </GridItem>
       <GridItem area="main">
         <GameGrid />
